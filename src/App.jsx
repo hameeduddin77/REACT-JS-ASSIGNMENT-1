@@ -1,124 +1,103 @@
-// import Header from "./header";
+// import React from 'react';
+// import Header from './Header';
 
 // function App() {
 //   return (
-//     <>
+//     <div>
 //       <Header />
-//     </>
+//     </div>
 //   );
 // }
-
 // export default App;
 
+// question 2
 
-// TASK 2
-// import Task2 from "Task2.jsx"
-// import Welcome from "./Task2.JSX";
+// import React from 'react';
+// import Welcome from './Welcome';
 
 // function App() {
 //   return (
-//     <>
-//       < Welcome/>
-
-//     </>
+//     <div>
+//       <Welcome />
+//     </div>
 //   );
 // }
-
 // export default App;
 
-// // Task 3
-// import Task3 from "./Task3";
+// question 3
+
+// import React from 'react';
+// import Student from './Student';
 
 // function App() {
 //   return (
-//     <>
-//       <Student name="Hameed" age={18} className="10th" />
-//     </>
+//     <div style={{ padding: '20px' }}>
+//       {/* Hum yahan se data bhej rahe hain */}
+//       <Student name="Hameed Uddin" age={28} class="Web Development" />
+//     </div>
 //   );
 // }
-
 // export default App;
 
-// task4
-// import Task4 from "./Task4";
+// question 4
+// import React from 'react';
+// import MarksInput from './MarksInput';
 
 // function App() {
 //   return (
-//     <>
+//     <div>
 //       <MarksInput />
-//     </>
+//     </div>
 //   );
 // }
-
 // export default App;
 
-// // Task 5
-// import Task5 from "./Task5";
+// question 5
+
+// import React from 'react';
+// import EvenOdd from './EvenOdd';
 
 // function App() {
 //   return (
-//     <>
+//     <div>
 //       <EvenOdd />
-//     </>
-//   );
-// }
-
-// export default App;
-
-// Task6
-// import Task6 from "./Task6";
-
-// function App() {
-//   return (
-//     <>
-//       <VoteCheck />
-//     </>
-//   );
-// }
-
-// export default App;
-
-// Task 7
-// import Task7 from "./Task7";
-
-// function App() {
-//   return (
-//     <>
-//       <LoginCheck />
-//     </>
-//   );
-// }
-
-// export default App;
-
-// Task 8
-// import Task8 from "./Task8";
-
-// function App() {
-//   return (
-//     <div>
-//       <h1>Task 8 - Access Check</h1>
-//       <AccessCheck />
 //     </div>
 //   );
 // }
-
 // export default App;
 
-// Task 9
-// import AccessCheck from "./components/AccessCheck";
-// import Task9 from "./Task9";
+// question 6
+// import React from 'react';
+// import VoteCheck from './VoteCheck';
 
 // function App() {
-//   return (
-//     <div>
-//       <h1>React Tasks</h1>
-
-//       <AccessCheck />
-//       <hr />
-//       <Result />
-//     </div>
-//   );
+//   return <VoteCheck />;
 // }
+// export default App;
 
+// question 7
+// import React from 'react';
+// import LoginCheck from './LoginCheck';
+
+// function App() {
+//   return <LoginCheck />;
+// }
+// export default App;
+
+// question 8
+// import React from 'react';
+// import AccessCheck from './AccessCheck';
+
+// function App() {
+//   return <AccessCheck />;
+// }
+// export default App;
+
+// question 9
+// import React from 'react';
+// import Result from './Result';
+
+// function App() {
+//   return <Result />;
+// }
 // export default App;
